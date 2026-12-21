@@ -229,7 +229,8 @@
       "theme": "guepes",
       "keyword": "éloigner guêpes terrasse",
       "brief": "Gestes simples (sucres, déchets, fruits tombés), pièges maison : limites et impact sur les autres insectes, quand la présence régulière signale un nid proche, pourquoi appeler un pro. Lien /destruction-nid-de-guepes/.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-21"
     },
     {
       "slug": "nid-de-guepes-dans-le-mur-ou-toiture",
@@ -279,6 +280,66 @@
       "theme": "generic",
       "keyword": "contrat dératisation désinsectisation professionnel Aix",
       "brief": "Cible commerces, restaurants, entrepôts, syndics du pays d'Aix : principe du passage préventif régulier, rapport d'intervention et traçabilité, avantages vs interventions ponctuelles. Pas de prix. Liens /deratisation/, /desinsectisation/, /devis/.",
+      "status": "pending"
+    },
+    {
+      "slug": "piegeage-frelon-asiatique-printemps",
+      "title": "Piégeage du frelon asiatique au printemps : utile ou pas ?",
+      "cardTitle": "Piéger le frelon asiatique au printemps",
+      "tag": "Frelons",
+      "theme": "frelons",
+      "keyword": "piégeage frelon asiatique printemps",
+      "brief": "Cycle des fondatrices qui sortent d'hibernation en février-avril, intérêt et limites du piégeage sélectif (risque de capturer des insectes utiles si mal réglé), pourquoi ce n'est pas un substitut à la destruction d'un nid confirmé, bons réflexes au jardin. Lien /destruction-nid-de-frelons/. Angle distinct de l'article 'frelon asiatique en hiver'.",
+      "status": "pending"
+    },
+    {
+      "slug": "nid-de-guepes-dans-le-sol-jardin",
+      "title": "Nid de guêpes dans le sol du jardin : un danger facile à manquer",
+      "cardTitle": "Nid de guêpes enterré au jardin",
+      "tag": "Guêpes",
+      "theme": "guepes",
+      "keyword": "nid de guêpes dans le sol jardin",
+      "brief": "Pourquoi certaines guêpes (guêpes communes) nichent sous terre, comment repérer l'entrée (petit trou, va-et-vient au ras du sol), risque réel lors de la tonte ou du jardinage, pourquoi ne jamais arroser ou boucher soi-même. Lien /destruction-nid-de-guepes/. Angle distinct de l'article terrasse et de l'article nid dans le mur.",
+      "status": "pending"
+    },
+    {
+      "slug": "cafards-immeuble-traitement-collectif",
+      "title": "Cafards en immeuble : pourquoi le traitement doit être collectif",
+      "cardTitle": "Cafards en immeuble : agir ensemble",
+      "tag": "Cafards",
+      "theme": "cafards",
+      "keyword": "cafards immeuble traitement collectif",
+      "brief": "Pourquoi les blattes circulent d'un appartement à l'autre par les gaines techniques et parties communes, pourquoi traiter un seul logement ne suffit pas, rôle du syndic pour coordonner un traitement à l'échelle de la colonne ou de l'immeuble, suivi dans la durée. Lien /desinsectisation/. Angle distinct des articles cafards existants (pourquoi ils reviennent, identification, restaurant).",
+      "status": "pending"
+    },
+    {
+      "slug": "anti-nuisibles-trets-rousset",
+      "title": "Anti-nuisibles à Trets et Rousset : les bons réflexes selon la saison",
+      "cardTitle": "Nuisibles à Trets et Rousset",
+      "tag": "Guide",
+      "theme": "generic",
+      "keyword": "anti-nuisibles Trets Rousset",
+      "brief": "SEO local : panorama des nuisibles rencontrés à Trets et Rousset (pavillons avec jardin, proximité Sainte-Victoire, bâti ancien) selon les saisons, quand appeler, zone d'intervention. Liens /anti-nuisibles-trets/, /anti-nuisibles-rousset/, /zone-intervention/.",
+      "status": "pending"
+    },
+    {
+      "slug": "nid-de-frelons-salon-de-provence",
+      "title": "Nid de frelons à Salon-de-Provence : agir vite et sans risque",
+      "cardTitle": "Nid de frelons à Salon-de-Provence",
+      "tag": "Frelons",
+      "theme": "frelons",
+      "keyword": "nid de frelons Salon-de-Provence",
+      "brief": "Article SEO local : où se cachent les nids dans ce secteur (mas, cabanons, toitures anciennes), ne jamais intervenir soi-même, déroulé d'une intervention, délais. Liens /anti-nuisibles-salon-de-provence/, /destruction-nid-de-frelons/.",
+      "status": "pending"
+    },
+    {
+      "slug": "depigeonnage-deroulement-intervention",
+      "title": "Dépigeonnage : comment se déroule une intervention de A à Z",
+      "cardTitle": "Dépigeonnage : le déroulé d'une intervention",
+      "tag": "Dépigeonnage",
+      "theme": "pigeons",
+      "keyword": "dépigeonnage intervention déroulement",
+      "brief": "Étapes concrètes d'une intervention de dépigeonnage : diagnostic, choix de la solution (pics, filets, câblage), dépose et nettoyage des nids existants, désinfection, durée du chantier, entretien ensuite. Lien /depigeonnage/. Angle distinct des articles pigeons existants (solutions durables, copropriété) : ici le déroulé pratique.",
       "status": "pending"
     }
   ]
